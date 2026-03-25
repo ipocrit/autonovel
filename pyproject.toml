@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonovel"
+version = "0.1.0"
+description = "Automatic long-form novel drafting pipeline powered by the OpenAI Responses API."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Codex" }
+]
+dependencies = [
+  "python-docx>=0.8.11",
+]
+
+[project.scripts]
+autonovel = "autonovel.cli:main"
+autonovel-web = "autonovel.webapp:main"
+
+[tool.setuptools]
+packages = ["autonovel"]
